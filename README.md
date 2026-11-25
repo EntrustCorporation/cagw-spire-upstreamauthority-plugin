@@ -10,8 +10,8 @@ that signs SPIRE's intermediate CA certificates using an Entrust CA Gateway
 
 ## Supported SPIRE versions
 
-Built against `spire-plugin-sdk` v1.15.3 and tested against SPIRE server 1.15.3.
-Other 1.15.x releases are expected to work; earlier lines are not tested.
+Built against `spire-plugin-sdk` v1.16.0 and tested against SPIRE server 1.16.0.
+Other 1.16.x releases are expected to work; earlier lines are not tested.
 
 The SDK version in [go.mod](./go.mod) and the SPIRE server image pinned in the
 [Dockerfile](./Dockerfile) are kept on the same release line.
