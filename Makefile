@@ -13,7 +13,7 @@ SPIRE_SERVER_IMAGE ?=
 
 # Pinned developer tooling. CI installs the same version via `make tools`, so
 # this is the single place the linter version is defined.
-GOLANGCI_LINT_VERSION ?= v2.12.2
+GOLANGCI_LINT_VERSION ?= v2.15.0
 
 # Resolved by path rather than PATH, so `make lint` always runs the version
 # `make tools` installed. Override to use a linter from elsewhere.

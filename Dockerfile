@@ -1,9 +1,9 @@
 ## ── UpstreamAuthority plugin ─────────────────────────────────────────
 
-ARG GO_IMAGE=golang:1.25-alpine
-ARG ALPINE_IMAGE=alpine:3.22
+ARG GO_IMAGE=golang:1.27.4-alpine
+ARG ALPINE_IMAGE=alpine:3.23
 # Kept in step with the spire-plugin-sdk version in go.mod.
-ARG SPIRE_SERVER_IMAGE=ghcr.io/spiffe/spire-server:1.15.3
+ARG SPIRE_SERVER_IMAGE=ghcr.io/spiffe/spire-server:1.16.0
 
 # Runs on the native build platform and cross-compiles, avoiding QEMU emulation.
 FROM --platform=$BUILDPLATFORM ${GO_IMAGE} AS build
